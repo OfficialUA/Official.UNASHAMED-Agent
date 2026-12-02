@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T20:33:38.462795",
-  "total_videos": 197,
+  "last_updated": "2026-12-02T05:04:28.914885",
+  "total_videos": 198,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -900,6 +900,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "PR7gFu4p_SU",
+      "channel_name": "J.D. Farag",
+      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
+      "title": "\u201cI have a confession to make\u201d | Pastor JD Farag",
+      "description": "This is one of the most difficult prophecy updates I've ever done.\u201d Pastor JD opens up about the severest spiritual attack of his life, ...",
+      "published_at": "2026-12-01T01:14:15Z",
+      "url": "https://www.youtube.com/watch?v=PR7gFu4p_SU",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-02T05:04:21.617919",
+      "clip_markers": []
+    },
+    {
       "video_id": "tl_wH70nF-A",
       "channel_name": "J.D. Farag",
       "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-24T19:10:37.654873",
-      "clip_markers": []
-    },
-    {
-      "video_id": "zBFgRbtOnf4",
-      "channel_name": "Prophecy Pros",
-      "channel_id": "UCM5pZmeOIGuO3naMnJYg3gA",
-      "title": "Truth is worth defending. The Bible calls us to contend for the faith.",
-      "description": "Season 10, Episode 2: Contending For The Faith In The Last Days #prophecypros #strongfaith #apologetics #speaktruth.",
-      "published_at": "2026-06-15T07:00:18Z",
-      "url": "https://www.youtube.com/watch?v=zBFgRbtOnf4",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-24T19:05:23.194268",
       "clip_markers": []
     }
   ]
