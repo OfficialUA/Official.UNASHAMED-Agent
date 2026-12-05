@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-04T16:28:36.607847",
-  "total_videos": 192,
+  "last_updated": "2026-12-05T16:38:20.507645",
+  "total_videos": 193,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -91,6 +91,19 @@
       "relevance_score": 5,
       "status": "pending",
       "discovered_at": "2026-09-09T12:30:39.027510",
+      "clip_markers": []
+    },
+    {
+      "video_id": "npYLnaw08Z0",
+      "channel_name": "J.D. Farag",
+      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
+      "title": "Bible Prophecy Update, Facing The Reality Of What\u2019s Happening Right Now - Sunday, December 6th, 2026",
+      "description": "Pastor JD explains that the reality of what's happening right now is the controlled demolition of the world economy to replace it ...",
+      "published_at": "2026-12-04T23:36:56Z",
+      "url": "https://www.youtube.com/watch?v=npYLnaw08Z0",
+      "relevance_score": 4,
+      "status": "pending",
+      "discovered_at": "2026-12-05T16:38:12.494972",
       "clip_markers": []
     },
     {
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-14T11:08:23.124583",
-      "clip_markers": []
-    },
-    {
-      "video_id": "gpBrrMyBojg",
-      "channel_name": "Behold Israel (Amir Tsarfati)",
-      "channel_id": "UCa3C7WpFobavsDJdkKUtodw",
-      "title": "SHOCKING Iran Deal Sparks Major Prophecy Questions | CONNECT Q&amp;A",
-      "description": "A shocking agreement involving Iran has left many asking what it means for Israel, America, and Bible prophecy. As global ...",
-      "published_at": "2026-06-15T16:40:51Z",
-      "url": "https://www.youtube.com/watch?v=gpBrrMyBojg",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-24T19:10:37.654873",
       "clip_markers": []
     }
   ]
