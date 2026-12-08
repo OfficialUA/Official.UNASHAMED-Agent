@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T21:04:32.157485",
-  "total_videos": 192,
+  "last_updated": "2026-12-08T19:50:19.644310",
+  "total_videos": 193,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -913,6 +913,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "rDu4oKE-XlA",
+      "channel_name": "J.D. Farag",
+      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
+      "title": "Preplanned and Unprecedented | Pastor JD Farag",
+      "description": "This was preplanned but it was prerecorded as Bible prophecy. Pastor JD shares that the outages, closures, and crashes ...",
+      "published_at": "2026-12-08T01:44:27Z",
+      "url": "https://www.youtube.com/watch?v=rDu4oKE-XlA",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-08T19:50:13.711145",
+      "clip_markers": []
+    },
+    {
       "video_id": "PR7gFu4p_SU",
       "channel_name": "J.D. Farag",
       "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-14T11:08:23.124502",
-      "clip_markers": []
-    },
-    {
-      "video_id": "pvEMFCMNsfg",
-      "channel_name": "J.D. Farag",
-      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
-      "title": "Pastor JD shares how we\u2019re witnessing false peace come through deception, distraction, &amp; destruction",
-      "description": "Pastor JD shares how in the last days, the Antichrist will rise and 'destroy wonderfully' and 'by peace shall destroy many.",
-      "published_at": "2026-06-24T18:48:59Z",
-      "url": "https://www.youtube.com/watch?v=pvEMFCMNsfg",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-14T11:08:23.124583",
       "clip_markers": []
     }
   ]
