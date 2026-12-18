@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T14:41:22.409639",
-  "total_videos": 196,
+  "last_updated": "2026-12-18T14:28:25.455018",
+  "total_videos": 199,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -510,6 +510,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "h7UtsMQPJkg",
+      "channel_name": "Gabe Poirot",
+      "channel_id": "UCWKMsegWgWqOa90t-DCZkdg",
+      "title": "Jesus\u2019s Scariest Warning Just Came To Pass.. (Get Ready)",
+      "description": "On this video, Gabe Poirot shares end times prophecy that is being fulfilled in 2027. It's the year of the exposure. It's time for the ...",
+      "published_at": "2026-12-18T00:05:15Z",
+      "url": "https://www.youtube.com/watch?v=h7UtsMQPJkg",
+      "relevance_score": 3,
+      "status": "pending",
+      "discovered_at": "2026-12-18T14:28:24.349160",
+      "clip_markers": []
+    },
+    {
       "video_id": "Y65xPSGNGKM",
       "channel_name": "Rob Skiba (Skiba News Nation)",
       "channel_id": "UCoiIt_v1D-6z75LmrdIU2aw",
@@ -965,6 +978,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "e4rP4j-Tq1E",
+      "channel_name": "J.D. Farag",
+      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
+      "title": "Prepared, not scared | Pastor JD Farag",
+      "description": "God makes known in His Word what's next, so we'll be prepared and not scared. Watch JD Farag's Prophecy Update \"WHAT ...",
+      "published_at": "2026-12-17T16:18:48Z",
+      "url": "https://www.youtube.com/watch?v=e4rP4j-Tq1E",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-18T14:28:18.682604",
+      "clip_markers": []
+    },
+    {
       "video_id": "wqmYl3LI0rc",
       "channel_name": "J.D. Farag",
       "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
@@ -1274,32 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-14T11:08:23.124190",
-      "clip_markers": []
-    },
-    {
-      "video_id": "w00GpWXuLtU",
-      "channel_name": "Prophecy Pros",
-      "channel_id": "UCM5pZmeOIGuO3naMnJYg3gA",
-      "title": "Stop letting fear make decisions.",
-      "description": "Season 13, Episode 1: Fear Emotions Of Eschatology #prophecypros #faithoverfear #scripture #bibletruth.",
-      "published_at": "2026-08-03T07:00:13Z",
-      "url": "https://www.youtube.com/watch?v=w00GpWXuLtU",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-07T10:38:51.514672",
-      "clip_markers": []
-    },
-    {
-      "video_id": "Zhtu4DU63h4",
-      "channel_name": "Prophecy Pros",
-      "channel_id": "UCM5pZmeOIGuO3naMnJYg3gA",
-      "title": "Season 19, Episode 10: Recent Archeological Findings in Light of Bible Prophecy with Randall Price",
-      "description": "The Prophecy Pros are joined by guest Randall Price to discuss some recent findings in Israel and the Mideast that relate to Bible ...",
-      "published_at": "2026-07-29T07:00:26Z",
-      "url": "https://www.youtube.com/watch?v=Zhtu4DU63h4",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-24T19:05:13.114373",
       "clip_markers": []
     }
   ]
