@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18T14:28:25.455018",
-  "total_videos": 199,
+  "last_updated": "2026-12-19T13:39:35.299167",
+  "total_videos": 202,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -978,6 +978,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "jEgEBaRA42U",
+      "channel_name": "J.D. Farag",
+      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
+      "title": "There is a point called too late | Pastor JD Farag",
+      "description": "\"There is a point called too late and you're left behind, and there's no guarantees.\" From JD Farag's Prophecy Update \"WHAT ...",
+      "published_at": "2026-12-18T15:07:22Z",
+      "url": "https://www.youtube.com/watch?v=jEgEBaRA42U",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-19T13:39:27.266891",
+      "clip_markers": []
+    },
+    {
       "video_id": "e4rP4j-Tq1E",
       "channel_name": "J.D. Farag",
       "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-07T10:38:51.514658",
-      "clip_markers": []
-    },
-    {
-      "video_id": "0tamI60S5LY",
-      "channel_name": "J.D. Farag",
-      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
-      "title": "Pastor JD explains how \u201cOccupy till He comes\u201d means you&#39;re sharing the Gospel until the rapture",
-      "description": "Pastor JD explains how \u201cOccupy till He comes\u201d should mean you're sharing the Gospel until the rapture, according to the parable ...",
-      "published_at": "2026-08-04T23:07:04Z",
-      "url": "https://www.youtube.com/watch?v=0tamI60S5LY",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-14T11:08:23.124190",
       "clip_markers": []
     }
   ]
