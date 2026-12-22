@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T17:19:06.382702",
-  "total_videos": 203,
+  "last_updated": "2026-12-22T15:20:58.207786",
+  "total_videos": 201,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -978,6 +978,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "dkgbS8McFJw",
+      "channel_name": "CBN News Online",
+      "channel_id": "UCYI_ychRnL7sJrG6PUSBpQA",
+      "title": "Special Quick Start Series: Bible Prophecy Fulfilled \u2014 The Nativity and Origins of Jesus",
+      "description": "PROGRAMMING ALERT!! If you're looking for a new episode of Quick Start, we're taking a short break from our regular show for a ...",
+      "published_at": "2026-12-22T10:23:50Z",
+      "url": "https://www.youtube.com/watch?v=dkgbS8McFJw",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-22T15:20:51.310524",
+      "clip_markers": []
+    },
+    {
       "video_id": "jEgEBaRA42U",
       "channel_name": "J.D. Farag",
       "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-12T11:12:17.506246",
-      "clip_markers": []
-    },
-    {
-      "video_id": "fBCHn5ysyg8",
-      "channel_name": "Prophecy Pros",
-      "channel_id": "UCM5pZmeOIGuO3naMnJYg3gA",
-      "title": "Season 19, Episode 11: On the Temple Mount: The Second Hand of Prophecy",
-      "description": "The Prophecy Pros focus on the density of prophetic details connected to the epicenter of Bible prophecy\u2014the Temple Mount.",
-      "published_at": "2026-08-05T07:00:21Z",
-      "url": "https://www.youtube.com/watch?v=fBCHn5ysyg8",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-07T10:38:51.514658",
       "clip_markers": []
     }
   ]
