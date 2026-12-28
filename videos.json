@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T14:54:08.544714",
+  "last_updated": "2026-12-28T18:14:47.773446",
   "total_videos": 196,
   "videos": [
     {
@@ -991,6 +991,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "HHTx8wAsW5o",
+      "channel_name": "Living Waters (Ray Comfort)",
+      "channel_id": "UCmrVJGUS1u5-Hsm_BFS_1YA",
+      "title": "Bible Prophecy is Coming in 2027. This is Catastrophic",
+      "description": "NEW: Ray Comfort's Memoir, Compelled: ...",
+      "published_at": "2026-12-28T17:00:43Z",
+      "url": "https://www.youtube.com/watch?v=HHTx8wAsW5o",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-28T18:14:43.453444",
+      "clip_markers": []
+    },
+    {
       "video_id": "dkgbS8McFJw",
       "channel_name": "CBN News Online",
       "channel_id": "UCYI_ychRnL7sJrG6PUSBpQA",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-24T19:05:07.663083",
-      "clip_markers": []
-    },
-    {
-      "video_id": "F-qmYQjJlPQ",
-      "channel_name": "Prophecy Pros",
-      "channel_id": "UCM5pZmeOIGuO3naMnJYg3gA",
-      "title": "God lets us take part in His work.",
-      "description": "Season 15, Episode 7: Angels Of Revelation Key Players End Times #bibleprophecy #godsplan #angels #revelation.",
-      "published_at": "2026-08-17T07:00:10Z",
-      "url": "https://www.youtube.com/watch?v=F-qmYQjJlPQ",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-24T19:05:08.765198",
       "clip_markers": []
     }
   ]
