@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-28T18:14:47.773446",
-  "total_videos": 196,
+  "last_updated": "2026-12-29T16:01:38.702808",
+  "total_videos": 197,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -991,6 +991,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "HyF7r_u3aUc",
+      "channel_name": "Living Waters (Ray Comfort)",
+      "channel_id": "UCmrVJGUS1u5-Hsm_BFS_1YA",
+      "title": "Trump Bombed Cuba. How This Fits Into 2027 Bible Prophecy",
+      "description": "Spurgeon Double: https://www.youtube.com/watch?v=VdxiZ9STiEE&t=79s NEW: Ray Comfort's Memoir, Compelled: ...",
+      "published_at": "2026-12-28T21:29:41Z",
+      "url": "https://www.youtube.com/watch?v=HyF7r_u3aUc",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-29T16:01:33.967844",
+      "clip_markers": []
+    },
+    {
       "video_id": "HHTx8wAsW5o",
       "channel_name": "Living Waters (Ray Comfort)",
       "channel_id": "UCmrVJGUS1u5-Hsm_BFS_1YA",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-25T09:55:04.990369",
-      "clip_markers": []
-    },
-    {
-      "video_id": "D5uhBKpaUZs",
-      "channel_name": "Prophecy Pros",
-      "channel_id": "UCM5pZmeOIGuO3naMnJYg3gA",
-      "title": "The church needs biblical discernment.",
-      "description": "Season 15, Episode 6: False Prophet Key Players End Times #bibleprophecy #thechurch #scripture #bodyofchrist.",
-      "published_at": "2026-08-24T07:00:29Z",
-      "url": "https://www.youtube.com/watch?v=D5uhBKpaUZs",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-24T19:05:07.663083",
       "clip_markers": []
     }
   ]
