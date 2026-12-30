@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29T16:01:38.702808",
-  "total_videos": 197,
+  "last_updated": "2026-12-30T15:38:02.874690",
+  "total_videos": 198,
   "videos": [
     {
       "video_id": "ZAF4-7gn4Eo",
@@ -991,6 +991,19 @@
       "clip_markers": []
     },
     {
+      "video_id": "pnEWNIj04XM",
+      "channel_name": "J.D. Farag",
+      "channel_id": "UCkz3m787ygph7Uvjxzngl-g",
+      "title": "Deceived people deceive people | Pastor JD Farag",
+      "description": "Deceived people deceive people who become deceived people. Pastor JD on the number one Bible prophecy marking the very ...",
+      "published_at": "2026-12-30T15:07:29Z",
+      "url": "https://www.youtube.com/watch?v=pnEWNIj04XM",
+      "relevance_score": 2,
+      "status": "pending",
+      "discovered_at": "2026-12-30T15:37:56.419116",
+      "clip_markers": []
+    },
+    {
       "video_id": "HyF7r_u3aUc",
       "channel_name": "Living Waters (Ray Comfort)",
       "channel_id": "UCmrVJGUS1u5-Hsm_BFS_1YA",
@@ -1287,19 +1300,6 @@
       "relevance_score": 2,
       "status": "pending",
       "discovered_at": "2026-08-24T19:09:51.388710",
-      "clip_markers": []
-    },
-    {
-      "video_id": "nmTIutaCNsM",
-      "channel_name": "Behold Israel (Amir Tsarfati)",
-      "channel_id": "UCa3C7WpFobavsDJdkKUtodw",
-      "title": "Bible Prophecy Q&amp;A: Iran, Israel &amp; the Millennium",
-      "description": "Israel may severely weaken Iran, but Bible prophecy indicates Persia still has a future role in the coming Ezekiel 38 coalition.",
-      "published_at": "2026-08-24T17:05:04Z",
-      "url": "https://www.youtube.com/watch?v=nmTIutaCNsM",
-      "relevance_score": 2,
-      "status": "pending",
-      "discovered_at": "2026-08-25T09:55:04.990369",
       "clip_markers": []
     }
   ]
